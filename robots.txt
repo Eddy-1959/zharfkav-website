@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://zharfkav.com/sitemap.xml
