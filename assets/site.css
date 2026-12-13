@@ -63,8 +63,8 @@ nav ul a:hover{color:var(--cream)}
 .card p{color:var(--muted);line-height:1.65;font-size:15px}
 .card ul{margin:20px 0 28px;list-style:none;font-size:14px;line-height:2;flex:1}
 .card li::before{content:"— ";color:var(--gold)}
-.cta{display:flex;justify-content:space-between;align-items:center;gap:12px;border-top:1px solid var(--line);padding-top:22px}
-.dom{font-size:14px;font-weight:600;direction:ltr;unicode-bidi:isolate}
+.cta{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px;border-top:1px solid var(--line);padding-top:22px}
+.dom{overflow-wrap:anywhere;font-size:14px;font-weight:600;direction:ltr;unicode-bidi:isolate}
 .free{font-size:13px;color:var(--muted)}
 .go{background:var(--ink);color:#fff;padding:12px 22px;border-radius:4px;font-size:14px;font-weight:500;white-space:nowrap}
 .card:hover .go{background:var(--gold);color:var(--ink)}
