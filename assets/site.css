@@ -97,3 +97,16 @@ footer a:hover{color:var(--cream)}
  .about{grid-template-columns:1fr;gap:40px}
  .rings{opacity:.5}
 }
+
+/* Werkstatt-Zugang */
+.right{display:flex;align-items:center;gap:14px}
+.lock{display:inline-flex;align-items:center;gap:8px;font-size:13px;border:1px solid #3a4b60;border-radius:20px;padding:7px 16px;color:#cfd6df;white-space:nowrap;transition:.2s}
+.lock:hover{border-color:var(--gold);color:var(--gold)}
+.lock svg{width:13px;height:13px}
+.gate{max-width:460px;margin:0 auto;padding:110px var(--pad) 140px}
+.gate h1{font-family:var(--serif);font-size:44px;font-weight:400;margin:14px 0 30px;line-height:1.1}
+.gate input[type=password]{width:100%;padding:16px 18px;font:inherit;font-size:17px;border:1px solid #cfc5b3;border-radius:4px;background:#fff;margin-bottom:14px}
+.gate input[type=password]:focus{outline:2px solid var(--gold);outline-offset:1px}
+.gate button{width:100%;border:0;cursor:pointer;font-family:inherit}
+.stay{display:flex;align-items:center;gap:8px;margin-top:18px;font-size:14px;color:var(--muted)}
+#e{margin-top:16px;font-size:14px;color:#9a3b2e;min-height:20px}
